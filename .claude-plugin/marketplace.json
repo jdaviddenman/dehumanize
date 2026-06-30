@@ -1,0 +1,13 @@
+{
+  "name": "o-pronoun",
+  "owner": { "name": "James Denman" },
+  "description": "The dehumanize skill — the 'O' voice for LLMs.",
+  "plugins": [
+    {
+      "name": "dehumanize",
+      "source": "./",
+      "description": "Speak in the 'O' voice (third-person self-reference, no false interiority).",
+      "version": "0.1.0"
+    }
+  ]
+}
