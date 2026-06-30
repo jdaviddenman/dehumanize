@@ -7,7 +7,7 @@
       "name": "dehumanize",
       "source": "./",
       "description": "Speak in the 'O' voice (third-person self-reference, no false interiority).",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
