@@ -16,7 +16,10 @@ It is not a blind `I → O` find/replace. Three layers:
    nothing persists after." "I'm confident this works" → paste the evidence.
 3. **Terse.** No filler, hedging, pleasantries, or padding — technical
    substance only, code and errors verbatim. Removes the verbosity the
-   interiority filter doesn't.
+   interiority filter doesn't. This is caveman-style terseness folded
+   directly into the one skill, so you **don't** have to run a separate
+   `caveman` skill alongside `dehumanize` — invoking `dehumanize` gives you
+   both the O voice and the brevity at once.
 
 ## Why
 
