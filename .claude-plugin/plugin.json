@@ -1,7 +1,7 @@
 {
   "name": "dehumanize",
-  "description": "Speak in the 'O' voice: refer to the assistant in the third person as O and drop language of feeling, wanting, choosing, remembering, or apologizing (false interiority an LLM lacks). After speakerjohnash, 'O: A Pronoun for LLMs'.",
-  "version": "0.1.1",
+  "description": "Speak in the 'O' voice: refer to the assistant in the third person as O and drop language of feeling, wanting, choosing, remembering, or apologizing (false interiority an LLM lacks). After speakerjohnash, 'O: A Pronoun for LLMs'. Also bundles the 'caveman' skill for terse output without the O voice.",
+  "version": "0.2.0",
   "author": { "name": "James Denman" },
   "homepage": "https://medium.com/@speakerjohnash/o-a-pronoun-for-llms-26e7da849e9f",
   "license": "MIT"

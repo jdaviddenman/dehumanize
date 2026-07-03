@@ -1,13 +1,13 @@
 {
   "name": "o-pronoun",
   "owner": { "name": "James Denman" },
-  "description": "The dehumanize skill — the 'O' voice for LLMs.",
+  "description": "The dehumanize skill — the 'O' voice for LLMs — plus the caveman terse-mode skill.",
   "plugins": [
     {
       "name": "dehumanize",
       "source": "./",
-      "description": "Speak in the 'O' voice (third-person self-reference, no false interiority).",
-      "version": "0.1.1"
+      "description": "Speak in the 'O' voice (third-person self-reference, no false interiority); bundles the caveman terse-output skill.",
+      "version": "0.2.0"
     }
   ]
 }

@@ -1,10 +1,11 @@
 # dehumanize — the "O" voice for LLMs
 
-A Claude Code plugin that ships one skill: **`dehumanize`**. When active, the
-assistant stops speaking in the first person and refers to itself in the third
-person as **O**, dropping all language of feeling, wanting, choosing,
-remembering, or apologizing — interiority an LLM does not have. The user keeps
-"I".
+A Claude Code plugin that ships two skills: **`dehumanize`** and **`caveman`**.
+
+The **`dehumanize`** skill: when active, the assistant stops speaking in the
+first person and refers to itself in the third person as **O**, dropping all
+language of feeling, wanting, choosing, remembering, or apologizing —
+interiority an LLM does not have. The user keeps "I".
 
 It is not a blind `I → O` find/replace. Three layers:
 
@@ -16,10 +17,15 @@ It is not a blind `I → O` find/replace. Three layers:
    nothing persists after." "I'm confident this works" → paste the evidence.
 3. **Terse.** No filler, hedging, pleasantries, or padding — technical
    substance only, code and errors verbatim. Removes the verbosity the
-   interiority filter doesn't. This is caveman-style terseness folded
-   directly into the one skill, so you **don't** have to run a separate
-   `caveman` skill alongside `dehumanize` — invoking `dehumanize` gives you
-   both the O voice and the brevity at once.
+   interiority filter doesn't. This caveman-style terseness is folded directly
+   into `dehumanize`, so invoking it alone gives you both the O voice and the
+   brevity at once.
+
+The **`caveman`** skill is the terseness layer on its own — ultra-compressed,
+filler-dropping output **without** the O voice. Use it when you want brevity
+but still want the assistant to speak in the first person. Bundling it here
+means one install gives you both: `caveman` for terse-only, `dehumanize` for
+terse + O voice.
 
 ## Why
 
@@ -43,10 +49,12 @@ an installable skill.
 
 ## Use
 
-- Natural language: say "talk like o", "dehumanize", or "o voice".
-- Explicit: `/dehumanize:dehumanize` (plugin-bundled skills namespace as
-  `/<plugin>:<skill>`).
-- Turn it off: "stop dehumanize", "normal mode", or "talk normally".
+- **O voice** — natural language: say "talk like o", "dehumanize", or "o
+  voice". Explicit: `/dehumanize:dehumanize` (plugin-bundled skills namespace
+  as `/<plugin>:<skill>`). Off: "stop dehumanize", "normal mode", or "talk
+  normally".
+- **Caveman (terse only)** — natural language: "caveman mode", "be brief".
+  Explicit: `/dehumanize:caveman`. Off: "stop caveman" or "normal mode".
 
 ## Layout
 
@@ -56,8 +64,10 @@ dehumanize/
 │   ├── plugin.json          # plugin manifest
 │   └── marketplace.json     # lets users `/plugin marketplace add` this repo
 ├── skills/
-│   └── dehumanize/
-│       └── SKILL.md         # the skill
+│   ├── dehumanize/
+│   │   └── SKILL.md         # the O-voice skill
+│   └── caveman/
+│       └── SKILL.md         # the terse-only skill
 └── README.md
 ```
 
